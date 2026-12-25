@@ -1,4 +1,4 @@
-// Name: Paul Arthur | ID: 22459421 | Question 4
+// Name: Paul Arthur  ID: 22459421  Question 4
 public abstract class ServiceProvider implements Payable {
   private String providerName;
   private String customerAccount;
